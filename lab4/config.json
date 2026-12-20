@@ -1,0 +1,13 @@
+{
+  "input": { "file_name": "../data/DepthMap_8.dat" },
+  "output": { "file_name": "../exports/variant8.ply", "format": "ply" },
+  "reflection_model": {
+    "name": "lambert",
+    "diffuse_color": [0.12, 0.52, 0.46],
+    "specular_strength": 0.65,
+    "shininess": 32,
+    "roughness_radians": 0.85
+  },
+  "light": { "direction": [0.48, -0.55, -0.68], "intensity": 0.95, "ambient": 0.12 },
+  "camera": { "position_offset": [48, 30, 440], "width": 880, "height": 600 }
+}
